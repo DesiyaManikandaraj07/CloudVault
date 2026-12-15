@@ -5,9 +5,9 @@ const sourceS3 = new S3Client({
   region: "ap-south-1"
 });
 
-// Destination bucket: US East
+// Destination bucket: US West
 const destinationS3 = new S3Client({
-  region: "us-east-1"
+  region: "us-west-1"
 });
 
 module.exports = {
